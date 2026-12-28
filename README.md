@@ -7,6 +7,7 @@ At DAIR.AI we ❤️ reading AI papers so we've created this repo to highlight t
 Here is the weekly series:
 
 ## 2026
+- [Top AI Papers of the Week (December 21 - December 27)](years/2026.md#top-ai-papers-of-the-week-december-21---december-27---2026)
 - [Top AI Papers of the Week (December 14 - December 20)](years/2026.md#top-ai-papers-of-the-week-december-14---december-20---2026)
 - [Top AI Papers of the Week (December 7 - December 13)](years/2026.md#top-ai-papers-of-the-week-december-7---december-13---2026)
 - [Top AI Papers of the Week (November 30 - December 6)](years/2026.md#top-ai-papers-of-the-week-november-30---december-6---2026)
